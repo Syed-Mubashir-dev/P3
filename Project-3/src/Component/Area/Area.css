@@ -1,0 +1,74 @@
+.Area {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  margin-top: 7rem;
+}
+
+.First-div {
+  border: 1px solid rgb(211, 210, 210);
+  box-shadow: 1px 0px 4px 0px rgb(214, 214, 214);
+  border-radius: 15px;
+  width: 35%;
+  padding-top: 10px;
+}
+.First-div h2 {
+  text-align: center;
+  border-bottom: 1px solid rgb(129, 127, 127);
+  padding: 20px 0;
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: -2px;
+}
+
+.First {
+  padding: 30px 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid rgb(226, 225, 225);
+}
+.First p {
+  font-size: 12px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.Sec-div {
+  width: 35%;
+  padding-top: 10px;
+}
+.Sec-div h2 {
+  text-align: center;
+  font-weight: 400;
+  padding: 20px 0;
+  color: #6f6f6f;
+  letter-spacing: -2px;
+  border-bottom: 1px solid rgb(129, 127, 127);
+}
+
+.main {
+  border-right: 1px solid rgb(226, 225, 225);
+}
+
+@media only screen and (max-width: 799px) {
+  .First p {
+    font-size: 10px;
+  }
+}
+
+@media only screen and (max-width: 610px) {
+  .First p {
+    font-size: 8px;
+  }
+  .Area {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+
+  .First-div,
+  .Sec-div {
+    min-width: 230px;
+  }
+}

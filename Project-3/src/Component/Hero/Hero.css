@@ -1,0 +1,73 @@
+.Hero {
+  text-align: center;
+  padding-top: 45px;
+  overflow: clip;
+}
+
+.Hero-Heading p,
+.Hero-Heading span {
+  font-size: clamp(3rem, 12vw, 9rem);
+  letter-spacing: -11px;
+  font-family: "Crimson Text:Regular";
+  color: #000;
+  line-height: 125px;
+}
+
+.Hero-Div {
+  position: relative;
+  height: 358px;
+  width: 95%;
+  background-color: #8e9c78;
+  margin: 0 auto;
+  border-radius: 30px;
+  margin-top: 15rem;
+}
+
+.Hero-Div img {
+  position: absolute;
+  top: -47.3%;
+  bottom: auto;
+  transform: translateX(-50%);
+}
+
+@media only screen and (max-width: 1280px) {
+  .Hero-Div img {
+    top: -23.2%;
+  }
+}
+
+@media only screen and (max-width: 969px) {
+  .Hero-Heading p,
+  .Hero-Heading span {
+    font-size: clamp(3rem, 15vw, 10rem);
+    display: block;
+    letter-spacing: -4px;
+    line-height: 110px;
+  }
+}
+
+@media only screen and (max-width: 799px) {
+  .Hero-Heading p,
+  .Hero-Heading span {
+    font-size: clamp(5rem, 12vw, 10rem);
+    letter-spacing: -7px;
+    line-height: 110px;
+    display: inline;
+  }
+
+  .Hero {
+    padding-top: 120px;
+  }
+  .Hero-Div {
+    margin-top: 10rem;
+  }
+}
+
+@media only screen and (max-width : 600px){
+  .Hero-Heading p,
+  .Hero-Heading span {
+    font-size: clamp(4rem, 19vw, 10rem);
+    letter-spacing: -4px;
+    line-height: 80px;
+  }
+}

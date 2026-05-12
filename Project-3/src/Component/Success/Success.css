@@ -1,0 +1,97 @@
+.Success {
+  width: 95%;
+  margin: 0 auto;
+  padding: 50px 0;
+}
+
+.DF {
+  display: flex;
+  justify-content: space-between;
+  align-self: center;
+  margin-bottom: 50px;
+}
+.DF h1 {
+  font-weight: 500;
+  font-size: 3.5rem;
+  font-family: "Crimson Text:Regular";
+}
+
+.btn {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  background-color: #dfecc6;
+  text-decoration: none;
+  color: #000;
+  transition: 0.5s;
+}
+
+.btn:hover {
+  background-color: #8e9c78;
+  color: #fff;
+}
+
+.Child-1 {
+  width: 32%;
+  padding: 40px 0;
+  border-top: 1px solid rgb(190, 189, 189);
+}
+
+.Child-1 .icon {
+  margin-bottom: 37px;
+}
+
+.Most-child {
+  padding: 0 18px;
+}
+
+.Child-1 span {
+  font-size: 17px;
+  font-family: "Crimson Text:Regular";
+  font-weight: 500;
+}
+.Child-1 p {
+  font-size: 14px;
+  color: #6f6f6f;
+  margin-top: 15px;
+}
+
+.wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+.Parent {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+}
+
+@media only screen and (max-width: 1200px) {
+  .Child-1 p {
+    font-size: 13px;
+  }
+}
+
+@media only screen and (max-width: 799px) {
+  .Child-1 span {
+    font-size: 16px;
+  }
+  .Parent{
+    overflow-x: auto;
+  }
+  .Child-1 {
+  min-width: 240px;
+  flex-shrink: 0;
+}
+.DF {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+}

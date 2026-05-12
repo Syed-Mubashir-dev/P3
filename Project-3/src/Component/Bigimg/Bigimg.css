@@ -1,0 +1,19 @@
+.Big-img {
+  width: 95%;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.Big-img img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+@media only screen and (max-width: 500px) {
+  .Big-img img {
+    height: 450px;
+    border-radius: 14px;
+  }
+}

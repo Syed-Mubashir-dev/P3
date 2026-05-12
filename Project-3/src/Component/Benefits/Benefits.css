@@ -1,0 +1,30 @@
+.Benefits{
+  width: 95%;
+  margin: 0 auto;
+  padding: 90px 0px;
+}
+
+.Benefits p{
+  font-size: 15px;
+  color: rgb(111, 111, 111);
+}
+
+.Benefits h1 {
+  font-family: "Crimson Text:Regular";
+  font-size: 3.3rem;
+  font-weight: 500;
+  margin-block: 40px;
+}
+.Benefits h4{
+  font-weight: 400;
+  font-size: 14px;
+  color: rgb(111, 111, 111);
+
+}
+
+@media only screen and (max-width:500px){
+  .Benefits h1 {
+  margin-block: 25px;
+  line-height: 45px;
+}
+}

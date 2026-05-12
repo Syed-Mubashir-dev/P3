@@ -1,0 +1,50 @@
+.Smith {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  margin-top: 8rem;
+  gap: 60px;
+  border-bottom: 1px solid rgb(211, 210, 210);
+  padding-bottom: 70px;
+}
+
+.Right-2 h2 {
+  font-weight: 500;
+  font-size: 2.5rem;
+  font-family: "Crimson Text:Regular";
+  letter-spacing: -1px;
+  margin-bottom: 30px;
+}
+
+.Right-2 span {
+  font-size: 14px;
+}
+
+.Right-2 p {
+  font-size: 11px;
+  margin-top: 5px;
+  color: #485c11;
+}
+
+@media only screen and (max-width: 1200px) {
+  .Smith {
+    flex-wrap: wrap;
+  }
+
+  .Left-2 img {
+    width: 95vw;
+  }
+}
+
+@media only screen and (max-width: 799px) {
+  .Right-2 h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media only screen and (max-width: 650px) {
+  .Right-2 h2 {
+    font-size: 2rem;
+  }
+}

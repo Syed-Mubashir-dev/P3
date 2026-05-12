@@ -1,0 +1,61 @@
+.Amplify{
+  width: 95%;
+  margin: 0 auto;
+}
+
+.divs{
+  display: flex;
+  gap: 30px;
+}
+
+.Box-1{
+  padding: 35px 0px;
+  border-top: 1px solid rgb(211, 210, 210);
+  width: 25%;
+}
+.Box-1 h3{
+  font-size: 16px;
+  font-weight: 400;
+  margin-block: 10px;
+}
+.Box-1 p {
+  color: rgb(111, 111, 111);
+  font-size: 13px;
+}
+ 
+@media only screen and (max-width:1199px){
+  .divs{
+    flex-wrap: wrap;
+
+}
+.Box-1{
+  width: 31%;
+}
+
+#box-1{
+  width: 100%;
+}
+
+}
+
+@media only screen and (max-width :914px){
+  .Box-1{
+  width: 48%;
+}
+
+#box-1{
+  width: 48%;
+}
+
+
+}
+
+
+@media only screen and (max-width :799px){
+  .Box-1{
+  width: 100%;
+}
+#box-1{
+  width: 100%;
+}
+}

@@ -1,0 +1,20 @@
+.Bigsec{
+  width: 95%;
+  margin: 0 auto;
+  padding: 35px 0px;
+  border-bottom: 1px solid rgb(190, 189, 189);
+
+}
+
+.Bigsec img {
+  width: 100%;
+  border-radius: 30px;
+}
+
+@media only screen and (max-width:500px){
+  .Bigsec img {
+    height: 300px;
+    border-radius: 14px;
+    object-fit: cover;
+  }
+}
